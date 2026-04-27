@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0f172a" />
+    <title>Picture in Picture</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="card" role="main">
+      <header class="card__header">
+        <div class="logo" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="4" width="20" height="14" rx="2" ry="2"></rect>
+            <rect x="13" y="11" width="7" height="5" rx="1"></rect>
+          </svg>
+        </div>
+        <h1>Picture in Picture</h1>
+        <p class="subtitle">Capture your screen and pop it out into a floating window.</p>
+      </header>
+
+      <section class="preview" aria-label="Video preview">
+        <video id="video" playsinline muted></video>
+        <div class="preview__placeholder" id="placeholder">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+            <line x1="8" y1="21" x2="16" y2="21"></line>
+            <line x1="12" y1="17" x2="12" y2="21"></line>
+          </svg>
+          <span>No screen shared yet</span>
+        </div>
+      </section>
+
+      <p class="status" id="status" role="status" aria-live="polite">Ready to start</p>
+
+      <div class="button-container">
+        <button id="request-btn" class="btn btn--primary" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+            <line x1="8" y1="21" x2="16" y2="21"></line>
+            <line x1="12" y1="17" x2="12" y2="21"></line>
+          </svg>
+          <span>Share Screen</span>
+        </button>
+        <button id="share-btn" class="btn btn--secondary" type="button" disabled>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="4" width="20" height="14" rx="2" ry="2"></rect>
+            <rect x="13" y="11" width="7" height="5" rx="1"></rect>
+          </svg>
+          <span>Open PiP</span>
+        </button>
+      </div>
+
+      <footer class="hint">
+        Tip: Picture-in-Picture works on Chromium-based browsers and Safari.
+      </footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
